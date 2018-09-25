@@ -4,3 +4,5 @@
 * Geometry
 * List
 * Math
+Versions
+* v1.0.0
