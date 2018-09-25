@@ -1,5 +1,5 @@
 ### [Home](https://github.com/thomascorrie/Miscellany/wiki)
-### [Nodes]
+### Nodes
 * [Container Packing](https://github.com/thomascorrie/Miscellany/wiki/Container-Packing)
 * Geometry
 * List
