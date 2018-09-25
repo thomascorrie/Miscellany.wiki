@@ -1,8 +1,5 @@
-# Miscellany for Dynamo #
-
 This wiki is for documenting Miscellany for Dynamo
 ## Contents ##
-* Nodes
 * [Container Packing](https://github.com/thomascorrie/Miscellany/wiki/Container-Packing)
 * Geometry
 * List
