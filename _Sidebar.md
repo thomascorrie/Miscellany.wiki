@@ -5,4 +5,4 @@
 * List
 * Math
 Versions
-* v1.0.0
+* [v1.0.0](https://github.com/thomascorrie/Miscellany/wiki/v1.0.0)
