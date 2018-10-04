@@ -12,4 +12,6 @@ Scalable display of a CoordinateSystem with the origin, axes and planes as outpu
 Scalable display of a plane with the origin and axes as outputs. The length input determines the length of the axes display and has a default value of 1000.
 #### Vector.Display
 ![CoordinateSystem.Display](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.Geometry.Abstract.Vector.Display.Small.png)  
-Scalable display of a Vector from a chosen point with the XYZ and vector length as outputs. The scale input multiplies the vector length for the display. If you have a unit vector (with a length of 1) then the scale will be the length of the display and has a default value of 1000.
+Scalable display of a Vector from a chosen point with the XYZ and vector length as outputs. The scale input multiplies the vector length for the display. If you have a unit vector (with a length of 1) then the scale will be the length of the display and has a default value of 1000.  
+
+![Display](https://github.com/thomascorrie/Miscellany/blob/develop/Samples/Miscellany-Samples-GeometryDisplay.gif)  
