@@ -1,6 +1,10 @@
 ### [Home](https://github.com/thomascorrie/Miscellany/wiki)
 ### Nodes
 * [Container Packing](https://github.com/thomascorrie/Miscellany/wiki/Container-Packing)
+  * Entities
+    * [Container](https://github.com/thomascorrie/Miscellany/wiki/Container)
+    * Item
+  * PackingService
 * [Geometry](https://github.com/thomascorrie/Miscellany/wiki/Geometry)
 * [List](https://github.com/thomascorrie/Miscellany/wiki/List)
 * Math
