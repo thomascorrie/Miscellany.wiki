@@ -1,7 +1,7 @@
 ### [Home](https://github.com/thomascorrie/Miscellany/wiki)
 ### Nodes
 * [Container Packing](https://github.com/thomascorrie/Miscellany/wiki/Container-Packing)
-* Geometry
+* [Geometry](https://github.com/thomascorrie/Miscellany/wiki/Geometry)
 * List
 * Math
 ### Versions
