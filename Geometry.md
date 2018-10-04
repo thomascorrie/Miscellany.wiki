@@ -4,8 +4,6 @@ Sample File: [Miscellany-Samples-GeometryDisplay.dyn](https://github.com/thomasc
 
 When working in millimetres, the Dynamo representations of CoordinateSystems and Planes are very small and when working with complex geometry it can be useful to see a representation of these abstract constructs. These three nodes make use of Dynamo's ByGeometryColor node to provide scalable representations along with consolidating their main properties into single nodes for ease of use.
 
-
-
 #### CoordinateSystem.Display
 ![CoordinateSystem.Display](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.Geometry.Abstract.CoordinateSystem.Display.Small.png)  
 Scalable display of a CoordinateSystem with the origin, axes and planes as outputs. The length input determines the length of the axes display and has a default value of 1000.
