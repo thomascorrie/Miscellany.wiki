@@ -3,7 +3,7 @@
 * [Container Packing](https://github.com/thomascorrie/Miscellany/wiki/Container-Packing)
   * Entities
     * [Container](https://github.com/thomascorrie/Miscellany/wiki/Container)
-    * Item
+    * [Item](https://github.com/thomascorrie/Miscellany/wiki/Item)
   * PackingService
 * [Geometry](https://github.com/thomascorrie/Miscellany/wiki/Geometry)
 * [List](https://github.com/thomascorrie/Miscellany/wiki/List)
