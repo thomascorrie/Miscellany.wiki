@@ -2,26 +2,25 @@ Code: [Container.cs](https://github.com/thomascorrie/Miscellany/blob/master/Misc
 
 A Container represents the entity into which Items are packed.
 
-#### Container.Container
-![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.ContainerPacking.Entities.Container.Container.Small.png)  
-Create a new Container
+Container.Container |
+--- |
+![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Container.Large.png) |
+>*Create a new Container*
 
-#### Container.Height
-![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.ContainerPacking.Entities.Container.Height.Small.png)  
-Get the height of a Container
+Container.Length | Container.Width | Container.Height
+--- | --- | ---
+![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Length.Large.png) | ![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Width.Large.png)  
+Get the width of a Container | ![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Height.Large.png)
 
-#### Container.ID
-![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.ContainerPacking.Entities.Container.ID.Small.png)  
-Get the id of a Container
+>*Get the length, width or height of a Container*
 
-#### Container.Length 
-![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.ContainerPacking.Entities.Container.Length.Small.png)  
-Get the length of a Container
+Container.ID |
+--- |
+![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.ID.Large.png) |
+>*Get the id of a Container*
 
-#### Container.Volume
-![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.ContainerPacking.Entities.Container.Volume.Small.png)  
-Get the volume of a Container
+Container.Volume |
+--- |
+![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Volume.Large.png) |
 
-#### Container.Width
-![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.ContainerPacking.Entities.Container.Width.Small.png)  
-Get the width of a Container
+>*Get the volume of a Container*
