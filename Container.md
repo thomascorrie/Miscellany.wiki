@@ -1,5 +1,7 @@
 Code: [Container.cs](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/ContainerPacking/Entities/Container.cs)  
 
+A Container represents the entity into which Items are packed.
+
 #### Container.Container
 ![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.ContainerPacking.Entities.Container.Container.Small.png)  
 Create a new Container
