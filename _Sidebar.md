@@ -11,3 +11,4 @@
 ### Versions
 * [v1.0.0](https://github.com/thomascorrie/Miscellany/wiki/v1.0.0)
 * [v1.1.7](https://github.com/thomascorrie/Miscellany/wiki/v1.1.7)
+* [v1.2.0](https://github.com/thomascorrie/Miscellany/wiki/v.1.2.0)
