@@ -9,8 +9,7 @@ Container.Container |
 
 Container.Length | Container.Width | Container.Height
 --- | --- | ---
-![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Length.Large.png) | ![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Width.Large.png)  
-Get the width of a Container | ![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Height.Large.png)
+![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Length.Large.png) | ![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Width.Large.png) | ![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Height.Large.png)
 
 >*Get the length, width or height of a Container*
 
