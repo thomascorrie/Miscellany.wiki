@@ -1,1 +1,1 @@
-![Logo](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.About.Miscellany.Small.png)  
+![Logo](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Small/Miscellany.About.Miscellany.Small.png) &nbsp;&nbsp; Miscellany for Dynamo
