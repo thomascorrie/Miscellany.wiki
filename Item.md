@@ -2,11 +2,25 @@ Code: [Item.cs](https://github.com/thomascorrie/Miscellany/blob/master/Miscellan
 
 An Item represents the entity to be packed into a Container
 
+## Create
+
 Item.Item |
 --- |
 ![Item](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Item.Item.Large.png) |
 
->*Create a new Item*
+>*Create a new Item*  
+> 
+>Inputs:  
+>>id - *int*  
+>>dim1 - *double*  
+>>dim2 - *double*    
+>>dim3 - *double*    
+>>quantity - *int*    
+>
+>Outputs:  
+>>item - *Miscellany Item object*
+
+## Query
 
 Item.CoordX | Item.CoordY | Item.CoordZ
 --- | --- | ---
