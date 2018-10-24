@@ -8,17 +8,7 @@ Item.Item |
 --- |
 ![Item](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Item.Item.Large.png) |
 
->*Create a new Item*  
-> 
->Inputs:  
->>id - *int*  
->>dim1 - *double*  
->>dim2 - *double*    
->>dim3 - *double*    
->>quantity - *int*    
->
->Outputs:  
->>item - *Miscellany Item object*
+>*Create a new Item from an id (int), three dimensions (double) and a quantity (int)*
 
 ## Query
 
