@@ -5,7 +5,7 @@ A Container represents the entity into which Items are packed.
 Container.Container |
 --- |
 ![Container](https://github.com/thomascorrie/Miscellany/blob/master/Miscellany/Resources/Images/Large/Miscellany.ContainerPacking.Entities.Container.Container.Large.png) |
->*Create a new Container*
+>*Create a new Container from an id (int) and xyz dimensions (double)*
 
 Container.Length | Container.Width | Container.Height
 --- | --- | ---
